@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-04T11:44:12.181951+00:00",
+  "last_update": "2026-12-05T04:49:27.330054+00:00",
   "per_symbol": {
     "OLDTEST0USDT": {
       "2026-07-10": {
@@ -2350,6 +2350,28 @@
         "mean_mom_3": 5.039735288909705e-07,
         "mean_rvol": 0.08750000000000001,
         "mean_confidence": 17.5
+      },
+      "2026-11-27": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 5.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 0.03192895530772852,
+        "mean_mom_3": -0.030111412225230047,
+        "mean_rvol": 0.011,
+        "mean_confidence": 5.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 0.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 0.03440535975889902,
+        "mean_mom_3": -0.010037137408410016,
+        "mean_rvol": 0.22,
+        "mean_confidence": 0.0
       }
     },
     "GLWBUSDT": {
@@ -4016,15 +4038,26 @@
         "mean_confidence": 36.333333333333336
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
         "n_short": 0,
-        "mean_score_long": 38.0,
+        "mean_score_long": 13.0,
         "mean_score_short": 0.0,
-        "mean_atr_pct": 2.467600033374651,
-        "mean_mom_3": 2.6448023496155457,
-        "mean_rvol": 0.652,
-        "mean_confidence": 38.0
+        "mean_atr_pct": 2.450647353487122,
+        "mean_mom_3": -3.1070402298850617,
+        "mean_rvol": 0.025,
+        "mean_confidence": 13.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 21.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 2.4678472555753235,
+        "mean_mom_3": -0.9634982397628306,
+        "mean_rvol": 0.547,
+        "mean_confidence": 21.0
       }
     },
     "HOMEUSDT": {
@@ -5636,15 +5669,26 @@
         "mean_confidence": 33.0
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
         "n_short": 0,
-        "mean_score_long": 53.0,
-        "mean_score_short": 3.5,
-        "mean_atr_pct": 3.052136983126925,
-        "mean_mom_3": 6.525744415960892,
-        "mean_rvol": 0.638,
-        "mean_confidence": 53.0
+        "mean_score_long": 7.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 3.1139411219863096,
+        "mean_mom_3": -3.200169866836533,
+        "mean_rvol": 0.021,
+        "mean_confidence": 7.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 1,
+        "n_short": 0,
+        "mean_score_long": 39.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 3.119167129640113,
+        "mean_mom_3": -0.010883761427957276,
+        "mean_rvol": 0.349,
+        "mean_confidence": 39.0
       }
     },
     "MNTUSDT": {
@@ -7069,15 +7113,26 @@
         "mean_confidence": 26.666666666666668
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
         "n_short": 0,
-        "mean_score_long": 37.0,
+        "mean_score_long": 5.0,
         "mean_score_short": 0.0,
-        "mean_atr_pct": 2.370782868364346,
-        "mean_mom_3": 0.476737917641744,
-        "mean_rvol": 0.8039999999999999,
-        "mean_confidence": 37.0
+        "mean_atr_pct": 2.2382708810157923,
+        "mean_mom_3": -1.7989417989418066,
+        "mean_rvol": 0.007,
+        "mean_confidence": 5.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 1,
+        "n_short": 0,
+        "mean_score_long": 46.0,
+        "mean_score_short": 19.0,
+        "mean_atr_pct": 2.2592925882073835,
+        "mean_mom_3": -0.7030827474310414,
+        "mean_rvol": 3.652,
+        "mean_confidence": 46.0
       }
     },
     "NBISBUSDT": {
@@ -8640,14 +8695,25 @@
         "mean_confidence": 18.333333333333332
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 1.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 1.0753187091435017,
+        "mean_mom_3": -0.3636045991068256,
+        "mean_rvol": 0.094,
+        "mean_confidence": 1.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 1,
         "n_short": 0,
         "mean_score_long": 26.0,
         "mean_score_short": 0.0,
-        "mean_atr_pct": 1.1421429065498345,
-        "mean_mom_3": 2.219622366751736,
-        "mean_rvol": 0.621,
+        "mean_atr_pct": 1.0335196980528178,
+        "mean_mom_3": 1.1304621953310394,
+        "mean_rvol": 0.14,
         "mean_confidence": 26.0
       }
     },
@@ -10564,14 +10630,25 @@
       },
       "2026-11-27": {
         "n_cycles": 1,
-        "n_long": 1,
+        "n_long": 0,
         "n_short": 0,
-        "mean_score_long": 27.0,
+        "mean_score_long": 7.0,
         "mean_score_short": 0.0,
-        "mean_atr_pct": 0.024860131196814683,
-        "mean_mom_3": 0.028978845442839078,
-        "mean_rvol": 1.074,
-        "mean_confidence": 27.0
+        "mean_atr_pct": 0.025051564208827565,
+        "mean_mom_3": -0.03995644747225084,
+        "mean_rvol": 0.035,
+        "mean_confidence": 7.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 7.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 0.026240083555040712,
+        "mean_mom_3": 0.0009991407389488506,
+        "mean_rvol": 0.332,
+        "mean_confidence": 7.0
       }
     },
     "USDCUSDT": {
@@ -11996,15 +12073,26 @@
         "mean_confidence": 21.333333333333332
       },
       "2026-11-27": {
-        "n_cycles": 2,
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 5.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 0.024266866151923187,
+        "mean_mom_3": -0.03395857054393709,
+        "mean_rvol": 0.024,
+        "mean_confidence": 5.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
         "n_long": 1,
         "n_short": 0,
-        "mean_score_long": 19.0,
+        "mean_score_long": 30.0,
         "mean_score_short": 0.0,
-        "mean_atr_pct": 0.02541277121948981,
-        "mean_mom_3": -0.001498301924218556,
-        "mean_rvol": 0.8385,
-        "mean_confidence": 19.0
+        "mean_atr_pct": 0.024453831668036316,
+        "mean_mom_3": 0.0009990708640807515,
+        "mean_rvol": 0.187,
+        "mean_confidence": 30.0
       }
     },
     "VVVUSDT": {
@@ -13526,6 +13614,28 @@
         "mean_mom_3": 1.3562674791387153,
         "mean_rvol": 0.2575,
         "mean_confidence": 28.5
+      },
+      "2026-11-27": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 17.0,
+        "mean_score_short": 24.0,
+        "mean_atr_pct": 2.8363451619550775,
+        "mean_mom_3": -12.62135922330098,
+        "mean_rvol": 0.507,
+        "mean_confidence": 24.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 1,
+        "n_short": 0,
+        "mean_score_long": 31.0,
+        "mean_score_short": 24.0,
+        "mean_atr_pct": 3.2990824761029436,
+        "mean_mom_3": -10.880829015544046,
+        "mean_rvol": 2.82,
+        "mean_confidence": 31.0
       }
     },
     "XAUTUSDT": {
@@ -14917,14 +15027,25 @@
         "mean_confidence": 16.0
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 1.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 1.0477979677228213,
+        "mean_mom_3": -0.4064929750375144,
+        "mean_rvol": 0.027,
+        "mean_confidence": 1.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 1,
         "n_short": 0,
         "mean_score_long": 26.0,
         "mean_score_short": 0.0,
-        "mean_atr_pct": 1.1191918504036455,
-        "mean_mom_3": 2.2321401055445547,
-        "mean_rvol": 0.6765000000000001,
+        "mean_atr_pct": 1.0053724491549425,
+        "mean_mom_3": 1.0773183061241403,
+        "mean_rvol": 0.173,
         "mean_confidence": 26.0
       }
     },
@@ -16350,15 +16471,26 @@
         "mean_confidence": 11.333333333333334
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
         "n_short": 0,
-        "mean_score_long": 26.0,
+        "mean_score_long": 13.0,
+        "mean_score_short": 4.0,
+        "mean_atr_pct": 2.1702163768654867,
+        "mean_mom_3": -2.2324865280985264,
+        "mean_rvol": 0.175,
+        "mean_confidence": 13.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 5.0,
         "mean_score_short": 0.0,
-        "mean_atr_pct": 2.2077477970740693,
-        "mean_mom_3": 2.011694581452496,
-        "mean_rvol": 0.718,
-        "mean_confidence": 26.0
+        "mean_atr_pct": 2.1616015711518433,
+        "mean_mom_3": -0.7849293563579284,
+        "mean_rvol": 0.404,
+        "mean_confidence": 5.0
       }
     },
     "ZECUSDT": {
@@ -17346,12 +17478,23 @@
         "n_cycles": 1,
         "n_long": 1,
         "n_short": 0,
-        "mean_score_long": 67.0,
-        "mean_score_short": 21.0,
-        "mean_atr_pct": 5.275332047050471,
-        "mean_mom_3": 6.023203443459421,
-        "mean_rvol": 1.135,
-        "mean_confidence": 67.0
+        "mean_score_long": 44.0,
+        "mean_score_short": 24.0,
+        "mean_atr_pct": 4.850576392800544,
+        "mean_mom_3": -2.1000568655196576,
+        "mean_rvol": 0.021,
+        "mean_confidence": 44.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 1,
+        "n_short": 0,
+        "mean_score_long": 31.0,
+        "mean_score_short": 9.0,
+        "mean_atr_pct": 4.885903974307258,
+        "mean_mom_3": 1.2841113166529377,
+        "mean_rvol": 0.43,
+        "mean_confidence": 31.0
       }
     },
     "ZEREBROUSDT": {
@@ -21130,15 +21273,26 @@
         "mean_confidence": 20.333333333333332
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
         "n_short": 0,
-        "mean_score_long": 32.0,
+        "mean_score_long": 17.0,
+        "mean_score_short": 4.0,
+        "mean_atr_pct": 3.514528342418367,
+        "mean_mom_3": -4.062788550323164,
+        "mean_rvol": 0.018,
+        "mean_confidence": 17.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 1,
+        "n_short": 0,
+        "mean_score_long": 42.0,
         "mean_score_short": 0.0,
-        "mean_atr_pct": 3.381660829793998,
-        "mean_mom_3": 5.687510219382726,
-        "mean_rvol": 0.708,
-        "mean_confidence": 32.0
+        "mean_atr_pct": 3.4175800800788547,
+        "mean_mom_3": 0.5830903790087361,
+        "mean_rvol": 0.287,
+        "mean_confidence": 42.0
       }
     },
     "EPICUSDT": {
@@ -26069,15 +26223,26 @@
         "mean_confidence": 10.666666666666666
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
         "n_short": 0,
-        "mean_score_long": 32.0,
+        "mean_score_long": 0.0,
         "mean_score_short": 0.0,
-        "mean_atr_pct": 1.9951364850639353,
-        "mean_mom_3": 2.474620895673528,
-        "mean_rvol": 0.7745,
-        "mean_confidence": 32.0
+        "mean_atr_pct": 2.016051055335326,
+        "mean_mom_3": -2.532679738562091,
+        "mean_rvol": 0.068,
+        "mean_confidence": 0.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 23.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 1.9419095085190357,
+        "mean_mom_3": 0.25062656641603714,
+        "mean_rvol": 0.717,
+        "mean_confidence": 23.0
       }
     },
     "KAITOUSDT": {
@@ -29561,14 +29726,25 @@
         "mean_confidence": 33.666666666666664
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 13.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 2.9161467929974862,
+        "mean_mom_3": -2.619047619047617,
+        "mean_rvol": 0.014,
+        "mean_confidence": 13.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 1,
         "n_short": 0,
         "mean_score_long": 38.0,
         "mean_score_short": 0.0,
-        "mean_atr_pct": 2.9120272063504777,
-        "mean_mom_3": 3.470286962416199,
-        "mean_rvol": 0.446,
+        "mean_atr_pct": 2.8509272491859137,
+        "mean_mom_3": 0.739523418241576,
+        "mean_rvol": 0.244,
         "mean_confidence": 38.0
       }
     },
@@ -31492,15 +31668,26 @@
         "mean_confidence": 40.666666666666664
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
         "n_short": 0,
-        "mean_score_long": 51.0,
-        "mean_score_short": 8.0,
-        "mean_atr_pct": 3.4049696590059524,
-        "mean_mom_3": 6.644873136674718,
-        "mean_rvol": 1.0510000000000002,
-        "mean_confidence": 51.0
+        "mean_score_long": 6.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 3.4010150274769106,
+        "mean_mom_3": -2.1688613477924066,
+        "mean_rvol": 0.031,
+        "mean_confidence": 6.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 11.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 3.4674979509153303,
+        "mean_mom_3": -1.1876484560570084,
+        "mean_rvol": 0.437,
+        "mean_confidence": 11.0
       }
     },
     "LAUSDT": {
@@ -32212,15 +32399,15 @@
         "mean_confidence": 35.666666666666664
       },
       "2026-11-27": {
-        "n_cycles": 2,
+        "n_cycles": 1,
         "n_long": 0,
-        "n_short": 2,
+        "n_short": 1,
         "mean_score_long": 31.0,
-        "mean_score_short": 52.0,
-        "mean_atr_pct": 15.299802873091576,
-        "mean_mom_3": -10.408820416028592,
-        "mean_rvol": 0.8034999999999999,
-        "mean_confidence": 52.0
+        "mean_score_short": 64.0,
+        "mean_atr_pct": 15.098498199774887,
+        "mean_mom_3": -5.535924617196714,
+        "mean_rvol": 0.038,
+        "mean_confidence": 64.0
       }
     },
     "CAKEUSDT": {
@@ -37748,6 +37935,28 @@
         "mean_mom_3": 4.9146684563351135,
         "mean_rvol": 0.416,
         "mean_confidence": 19.0
+      },
+      "2026-11-27": {
+        "n_cycles": 1,
+        "n_long": 1,
+        "n_short": 0,
+        "mean_score_long": 35.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 2.4390528628528343,
+        "mean_mom_3": 2.490842490842493,
+        "mean_rvol": 0.094,
+        "mean_confidence": 35.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 10.0,
+        "mean_score_short": 0.0,
+        "mean_atr_pct": 2.514518373673676,
+        "mean_mom_3": 1.3081395348837221,
+        "mean_rvol": 0.387,
+        "mean_confidence": 10.0
       }
     },
     "BANANAS31USDT": {
@@ -38295,15 +38504,26 @@
         "mean_confidence": 37.0
       },
       "2026-11-27": {
-        "n_cycles": 2,
+        "n_cycles": 1,
         "n_long": 1,
         "n_short": 0,
-        "mean_score_long": 24.5,
-        "mean_score_short": 11.0,
-        "mean_atr_pct": 4.096564675170022,
-        "mean_mom_3": 2.4620467857148887,
-        "mean_rvol": 0.45099999999999996,
-        "mean_confidence": 29.5
+        "mean_score_long": 59.0,
+        "mean_score_short": 7.0,
+        "mean_atr_pct": 4.056708339801419,
+        "mean_mom_3": 7.092198581560277,
+        "mean_rvol": 0.06,
+        "mean_confidence": 59.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 1,
+        "n_short": 0,
+        "mean_score_long": 54.0,
+        "mean_score_short": 15.0,
+        "mean_atr_pct": 4.691512585480161,
+        "mean_mom_3": 10.711188204683435,
+        "mean_rvol": 0.227,
+        "mean_confidence": 54.0
       }
     },
     "AKEUSDT": {
@@ -44404,12 +44624,12 @@
         "n_cycles": 1,
         "n_long": 0,
         "n_short": 0,
-        "mean_score_long": 9.0,
-        "mean_score_short": 22.0,
-        "mean_atr_pct": 4.169021084779994,
-        "mean_mom_3": -1.5030946065428739,
-        "mean_rvol": 1.091,
-        "mean_confidence": 22.0
+        "mean_score_long": 1.0,
+        "mean_score_short": 20.0,
+        "mean_atr_pct": 4.242756677341834,
+        "mean_mom_3": -5.760576057605766,
+        "mean_rvol": 0.033,
+        "mean_confidence": 20.0
       }
     },
     "AMPUSDT": {
@@ -49611,14 +49831,25 @@
         "mean_confidence": 47.0
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 0,
         "n_short": 0,
         "mean_score_long": 45.0,
-        "mean_score_short": 36.0,
-        "mean_atr_pct": 2.9641734189943456,
-        "mean_mom_3": 8.162347141886418,
-        "mean_rvol": 0.5735,
+        "mean_score_short": 45.0,
+        "mean_atr_pct": 2.8564162948023224,
+        "mean_mom_3": 4.314822213343984,
+        "mean_rvol": 0.05,
+        "mean_confidence": 45.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 0,
+        "mean_score_long": 45.0,
+        "mean_score_short": 45.0,
+        "mean_atr_pct": 2.9447418052269607,
+        "mean_mom_3": 4.677232315423279,
+        "mean_rvol": 0.494,
         "mean_confidence": 45.0
       }
     },
@@ -50261,14 +50492,25 @@
       },
       "2026-11-27": {
         "n_cycles": 1,
-        "n_long": 0,
+        "n_long": 1,
         "n_short": 0,
-        "mean_score_long": 0.0,
-        "mean_score_short": 24.0,
-        "mean_atr_pct": 7.572703502478174,
-        "mean_mom_3": 38.61878453038673,
-        "mean_rvol": 2.087,
-        "mean_confidence": 24.0
+        "mean_score_long": 53.0,
+        "mean_score_short": 40.0,
+        "mean_atr_pct": 8.567044444130586,
+        "mean_mom_3": -8.446215139442232,
+        "mean_rvol": 0.048,
+        "mean_confidence": 53.0
+      },
+      "2026-11-28": {
+        "n_cycles": 1,
+        "n_long": 0,
+        "n_short": 1,
+        "mean_score_long": 53.0,
+        "mean_score_short": 58.0,
+        "mean_atr_pct": 9.170694725239482,
+        "mean_mom_3": -3.723849372384945,
+        "mean_rvol": 0.926,
+        "mean_confidence": 58.0
       }
     },
     "PARTIUSDT": {
@@ -50809,15 +51051,15 @@
         "mean_confidence": 62.666666666666664
       },
       "2026-11-27": {
-        "n_cycles": 2,
-        "n_long": 2,
+        "n_cycles": 1,
+        "n_long": 1,
         "n_short": 0,
-        "mean_score_long": 61.0,
-        "mean_score_short": 37.0,
-        "mean_atr_pct": 6.535659436865963,
-        "mean_mom_3": -1.9888540071852971,
-        "mean_rvol": 0.544,
-        "mean_confidence": 61.0
+        "mean_score_long": 86.0,
+        "mean_score_short": 45.0,
+        "mean_atr_pct": 7.6909869335917245,
+        "mean_mom_3": 6.687402799377922,
+        "mean_rvol": 0.012,
+        "mean_confidence": 86.0
       }
     }
   },
